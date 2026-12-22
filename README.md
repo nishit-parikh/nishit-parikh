@@ -5,8 +5,6 @@ Cybersecurity student focused on **network security, defensive engineering and s
 
 🎓 **Honours Bachelor of Information Technology (Cybersecurity)** · Seneca Polytechnic · graduating September 2028
 
-🔭 Currently building: secure remote access (OpenVPN, jump host, PKI) for my [enterprise network project](https://github.com/nishit-parikh/secure-enterprise-network)
-
 🌱 Interested in: blue-team operations, network defence, identity and access management, Agentic AI
 
 ## 🌐 Socials:
