@@ -65,15 +65,3 @@ Cybersecurity student focused on **network security, defensive engineering and s
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 
-## 🏗️ Featured Project:
-
-### [secure-enterprise-network](https://github.com/nishit-parikh/secure-enterprise-network)
-
-A multi-zone enterprise network built from scratch and hardened one layer at a time, with
-real configs, network diagrams and test evidence for every stage.
-
-| Stage | What I built | Stack |
-|---|---|---|
-| [01 · Segmented core network](https://github.com/nishit-parikh/secure-enterprise-network/tree/main/01-segmented-core-network) | 4 zones as 802.1Q VLANs, authenticated OSPF, default-deny router firewalls, split-horizon DNS, Active Directory | Open vSwitch · FRR · nftables · BIND9 |
-| [02 · Host firewall automation](https://github.com/nishit-parikh/secure-enterprise-network/tree/main/02-host-firewall-automation) | A least-privilege firewall on every server, generated as code | Ansible · Jinja2 · WinRM |
-| [03 · DMZ threat inspection](https://github.com/nishit-parikh/secure-enterprise-network/tree/main/03-dmz-threat-inspection) | Inline IPS and WAF with custom rules, proven against real attacks | Suricata · ModSecurity · OWASP CRS |
