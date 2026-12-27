@@ -5,7 +5,7 @@ Cybersecurity student focused on **network security, defensive engineering and s
 
 🎓 **Honours Bachelor of Information Technology (Cybersecurity)** · Seneca Polytechnic · graduating September 2028
 
-🌱 Interested in: blue-team operations, network defence, identity and access management, Agentic AI
+🌱 Interested in: blue-team operations, Network Defence, Network Administration Identity and Access Management, Agentic AI
 
 ## 🌐 Socials:
 
