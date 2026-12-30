@@ -5,7 +5,7 @@ Cybersecurity student focused on **network security, defensive engineering and s
 
 🎓 **Honours Bachelor of Information Technology (Cybersecurity)** · Seneca Polytechnic · graduating September 2028
 
-🌱 Interested in: blue-team operations, Network Defence, Network Administration Identity and Access Management, Agentic AI
+🌱 Interested in: blue-team operations, Network Defence, Network Administration, Identity and Access Management, Agentic AI
 
 ## 🌐 Socials:
 
@@ -44,6 +44,9 @@ Cybersecurity student focused on **network security, defensive engineering and s
 ![Open vSwitch](https://img.shields.io/badge/Open%20vSwitch-5C6BC0?style=for-the-badge&logoColor=white)
 ![DNS](https://img.shields.io/badge/BIND9%20DNS-6A1B9A?style=for-the-badge&logoColor=white)
 ![DHCP](https://img.shields.io/badge/ISC%20DHCP-00897B?style=for-the-badge&logoColor=white)
+![BGP](https://img.shields.io/badge/BGP-FF8C00?style=for-the-badge&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-1565C0?style=for-the-badge&logoColor=white)
+![OSI Model](https://img.shields.io/badge/OSI%20Model-455A64?style=for-the-badge&logoColor=white)
 
 **Systems, identity & automation**
 
@@ -63,5 +66,3 @@ Cybersecurity student focused on **network security, defensive engineering and s
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-
